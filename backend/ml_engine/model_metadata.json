@@ -1,0 +1,70 @@
+{
+  "model_type": "RandomForestRegressor + RandomForestClassifier",
+  "metrics": {
+    "dataset_rows": 900,
+    "train_rows": 720,
+    "test_rows": 180,
+    "r2_score": 0.9093,
+    "mae_days": 13.61,
+    "rmse_days": 18.38,
+    "severity_accuracy": 0.8167
+  },
+  "feature_importances": [
+    {
+      "feature": "court_cases",
+      "label": "Active Court Litigation",
+      "importance": 0.4618
+    },
+    {
+      "feature": "environmental_clearance_delayed",
+      "label": "Environmental Clearance Bottleneck",
+      "importance": 0.211
+    },
+    {
+      "feature": "compensation_dispute_rate",
+      "label": "Compensation Dispute Rate",
+      "importance": 0.0876
+    },
+    {
+      "feature": "protest_reported",
+      "label": "Local Protest / Resistance",
+      "importance": 0.0875
+    },
+    {
+      "feature": "private_land_percentage",
+      "label": "Private Land Share (%)",
+      "importance": 0.0682
+    },
+    {
+      "feature": "avg_stage_overrun_ratio",
+      "label": "Milestone Stage Overrun",
+      "importance": 0.0429
+    },
+    {
+      "feature": "num_owners",
+      "label": "Fragmented Land Ownership",
+      "importance": 0.019
+    },
+    {
+      "feature": "land_area",
+      "label": "Total Land Area (Hectares)",
+      "importance": 0.0136
+    },
+    {
+      "feature": "project_type",
+      "label": "Project Type Complexity",
+      "importance": 0.0085
+    }
+  ],
+  "baseline_values": {
+    "project_type": "Industrial",
+    "land_area": 24.675,
+    "private_land_percentage": 28.9,
+    "court_cases": 0,
+    "compensation_dispute_rate": 0.05,
+    "environmental_clearance_delayed": 0,
+    "protest_reported": 0,
+    "num_owners": 13,
+    "avg_stage_overrun_ratio": 1.0
+  }
+}
